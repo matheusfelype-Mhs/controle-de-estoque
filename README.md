@@ -1,45 +1,41 @@
-# Nome do Projeto
+# Controle de estoque
 
-> Uma frase dizendo o que o projeto faz e para quem.
+> App para registrar materiais do almoxarifado com foto, nome, quantidade e descrição. Cada registro entra num relatório pesquisável com data e hora.
 
 ## 🔗 Acesse
 
-Link do projeto online (GitHub Pages, Vercel etc.), se houver.
+https://matheusfelype-mhs.github.io/controle-de-estoque/
 
 ## ✨ Funcionalidades
 
-- Funcionalidade 1
-- Funcionalidade 2
+- Tirar foto com a câmera do celular ou escolher uma imagem (também aceita arrastar e soltar)
+- Registrar material, quantidade e descrição
+- Relatório agrupado por dia, com busca por material ou descrição
+- Editar e excluir registros (com opção de desfazer)
+- Copiar o relatório em texto para colar no WhatsApp, e-mail ou planilha
+- Contadores de registros, unidades e registros do dia
 
 ## 🛠️ Tecnologias
 
-- Tecnologia 1
-- Tecnologia 2
+- HTML5
+- CSS3
+- JavaScript (sem frameworks)
+- GitHub Pages (hospedagem)
 
-## 📁 Estrutura
+## ⚠️ Status
 
-```
-├── src/       # código-fonte
-├── assets/    # imagens, ícones, fontes
-├── docs/      # documentação e anotações
-├── .gitignore
-├── LICENSE
-└── README.md
-```
+**Protótipo.** Os dados ficam só na página aberta: ao fechar ou recarregar, os registros somem. Os registros iniciais são fictícios, só para teste.
+
+Próximos passos:
+- [ ] Salvar os registros no navegador (localStorage)
+- [ ] Exportar o relatório em planilha (CSV)
+- [ ] Guardar os dados em um banco online para a equipe compartilhar
 
 ## 🚀 Como rodar
 
 1. Clone o repositório:
-   `git clone https://github.com/matheusfelype-Mhs/NOME-DO-REPO.git`
-2. Entre na pasta: `cd NOME-DO-REPO`
-3. Explique aqui como executar o projeto.
-
-## 📝 Checklist ao criar um projeto a partir deste template
-
-- [ ] Trocar o título e a descrição deste README
-- [ ] Preencher a descrição e os topics no "About" do repositório
-- [ ] Apagar as seções que não se aplicam
-- [ ] Nunca subir senhas ou tokens (use `.env`, já ignorado no `.gitignore`)
+   `git clone https://github.com/matheusfelype-Mhs/controle-de-estoque.git`
+2. Abra o arquivo `index.html` no navegador.
 
 ## 👤 Autor
 
